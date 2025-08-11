@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Mood Garden</title>
+  <style>
+    body { font-family: sans-serif; text-align: center; background: #e8f7f2; }
+    #garden { margin-top: 20px; font-size: 50px; }
+  </style>
+</head>
+<body>
+  <h1>Mood Garden 🌿</h1>
+  <input id="mood" placeholder="Type your mood..." />
+  <button onclick="grow()">Grow Garden</button>
+  <div id="garden">🌱</div>
+
+  <script>
+    function grow() {
+      let mood = document.get ElementById('mood').value.toLowerCase();
+      let plant = '🌱';
+      if (mood.includes('happy')) plant = '🌻';
+      else if (mood.includes('sad')) plant = '🌵';
+      else if (mood.includes('calm')) plant = '🌴';
+      document.getElementById('garden').textContent = plant;
+    }
+  </script>
+</body>
+</html>
